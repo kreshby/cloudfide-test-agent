@@ -1,5 +1,13 @@
 # Taskly App
 
+## GitHub PR unit-test agent
+
+This prototype uses Qwen on a standard GitHub-hosted CPU runner to propose unit tests for the React/TypeScript frontend and Python/FastAPI backend. A separate verifier checks the generated patch before it can be marked `VERIFIED`.
+
+**[Read the solution: architecture, demo, and verification results →](./SOLUTION.md)**
+
+The live demo exercised the workflow and verifier, but the generated frontend test failed TypeScript checking and the Qwen repair timed out. The final mixed-stack patch did **not** reach `VERIFIED`.
+
 ## Setup
 
 ```sh
